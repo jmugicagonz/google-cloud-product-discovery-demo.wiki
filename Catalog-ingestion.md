@@ -22,6 +22,8 @@ In order to ingest your catalog in BigQuery, we first need to create a [dataset]
 
 The format of the catalog can be CSV, JSONL, AVRO, Parquet, etc. (Refer to the [documentation](https://cloud.google.com/bigquery/docs/loading-data#batch_loading) for a complete list)
 
+In this case, our format is JSON, so it needs to be transformed to JSONL.
+
 ## 3. Assessing catalog quality
 
 ## 4. Fitting the catalog in the Retail Search schema
