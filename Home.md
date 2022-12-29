@@ -12,4 +12,6 @@ This demo shows an end-to-end catalog ingestion for [Retail Search](https://clou
 
 ## 2. [Ecommerce website Demo](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/wiki/Ecommerce-website-prototype)
 
+This demo shows how the [Retail API](https://cloud.google.com/retail/docs/reference/rest) can be implemented
+
 
