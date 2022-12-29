@@ -5,6 +5,7 @@ This demo shows an end-to-end catalog ingestion for [Retail Search](https://clou
 The following Google Cloud products are used in this demo:
 - [Vertex AI Workbench](https://cloud.google.com/vertex-ai/docs/workbench/introduction)
 - [BigQuery](https://cloud.google.com/bigquery?utm_source=google&utm_medium=cpc&utm_campaign=emea-es-all-en-dr-bkws-all-all-trial-e-gcp-1011340&utm_content=text-ad-none-any-dev_c-cre_574561258287-adgp_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20Data%20Analytics%20~%20BigQuery%23v1-kwid_43700072692462273-kwd-47616965283-userloc_1005530&utm_term=kw_bigquery-net_g-plac_&gclid=CjwKCAiAkrWdBhBkEiwAZ9cdcO3wqTeHA2RJRRK60ar8J6j_5bmIWuKyuio1HzoeBJaYhdNbvFa_mRoCwH4QAvD_BwE&gclsrc=aw.ds)
+- [Cloud Storage](https://cloud.google.com/storage)
 - [Retail Search](https://cloud.google.com/solutions/retail-product-discovery)
 
 **Next steps:**
@@ -17,7 +18,9 @@ The first step is getting a raw catalog in one of the common formats (e.g., CSV,
 
 ## 2. Preparing the catalog for ingestion in BigQuery
 
-In order to ingest your catalog in BigQuery, you first need to create a [dataset](https://cloud.google.com/bigquery/docs/datasets).
+In order to ingest your catalog in BigQuery, we first need to create a [dataset](https://cloud.google.com/bigquery/docs/datasets). Once created, we need to create a table inside the dataset, containing our catalog. For this table, we can use either directly upload our catalog or first upload it to [Cloud Storage](https://cloud.google.com/storage) and then imported to BigQuery.
+
+The format of the catalog can be CSV, JSONL, AVRO, Parquet, etc. (Refer to the [documentation](https://cloud.google.com/bigquery/docs/loading-data#batch_loading) for a complete list)
 
 ## 3. Assessing catalog quality
 
