@@ -1,3 +1,5 @@
 # Google Cloud Product Discovery Demo
 
-vljwnkrqkvnknef
+
+[catalog ingestion demo](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/wiki/Catalog-ingestion)
+
