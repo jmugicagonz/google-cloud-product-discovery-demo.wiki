@@ -30,7 +30,11 @@ The process followed to get a JSONL from a JSON is described in this [thread](ht
 
 An [Jupyter notebook](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/catalog-ingestion/RawCatalogToBQ.ipynb) has been created for an easier replication of this process.
 
+Once this process has been completed, the catalog can be imported into BigQuery, with the schema -> autodetect.
+
 ## 3. Assessing catalog quality
+
+Once the catalog has been ingested into BigQuery, its quality must be assessed. The catalog quality will be crucial for a right functioning of Retail Search. The purpose of this demo is not to assess quality aspects as a complete description for every product or the right categorisation. Thus, some basic aspects for a correct functionning will be exposed.
 
 ## 4. Fitting the catalog in the Retail Search schema
 
