@@ -1,6 +1,6 @@
 # Google Cloud Product Discovery Demo
 
-This repo contains reusable assets for an easier prototyping of Google Cloud Product Discovery. Moreover, it will smooth customers' adoption of the Product Discovery suite.
+This repo contains reusable assets for an easier prototyping of [Google Cloud Retail Product Discovery](https://cloud.google.com/solutions/retail-product-discovery). Moreover, it will smooth customers' adoption of the Product Discovery suite.
 
 
 
