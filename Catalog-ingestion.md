@@ -26,7 +26,7 @@ In this case, our format is JSON, and we will transform it to JSONL.
 
 For the sake of commodity, and in order to make some preliminar transformations, we will use Python. These transformations will ease the process of fitting this catalog to the Retail Search schema. For this process, a managed Jupyter notebook will be [deployed](https://cloud.google.com/vertex-ai/docs/workbench/managed/create-instance) in [Vertex AI Workbench](https://cloud.google.com/vertex-ai/docs/workbench/introduction).
 
-The process followed to get a JSONL from a JSON is described in this [thread](https://stackoverflow.com/questions/51390797/json-formatting-error-when-loading-into-google-big-query).
+The process followed to get a JSONL from a JSON is described in this [thread](https://stackoverflow.com/questions/51300674/converting-json-into-newline-delimited-json-in-python/51301075#51301075).
 
 ## 3. Assessing catalog quality
 
