@@ -28,6 +28,8 @@ For the sake of commodity, and in order to make some preliminar transformations,
 
 The process followed to get a JSONL from a JSON is described in this [thread](https://stackoverflow.com/questions/51300674/converting-json-into-newline-delimited-json-in-python/51301075#51301075).
 
+An [Jupyter notebook](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/catalog-ingestion/RawCatalogToBQ.ipynb) has been created for an easier replication of this process.
+
 ## 3. Assessing catalog quality
 
 ## 4. Fitting the catalog in the Retail Search schema
