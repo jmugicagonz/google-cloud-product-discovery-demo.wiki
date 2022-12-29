@@ -2,7 +2,7 @@
 
 This repo contains reusable assets for an easier prototyping of [Google Cloud Retail Product Discovery](https://cloud.google.com/solutions/retail-product-discovery). Moreover, it will smooth customers' adoption of the Product Discovery suite.
 
-The idea of this repo is to keep adding more assets to cover all the suite (Retail Search, Recommendations AI, Product Vision Search) for generic use cases.
+The idea of this repo is to keep adding more assets to cover all the suite (Retail Search, Recommendations AI, Product Vision Search) covering generic use cases.
 
 This repo is currently composed of two main parts. These two parts are connected, showcasing how a customer can begin with a raw catalog and have a functional website with Retail Search implemented.
 
