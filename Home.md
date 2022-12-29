@@ -6,7 +6,7 @@ The idea of this repo is to keep adding more assets to cover all the suite (Reta
 
 This repo is currently composed of two main parts:
 
-1. ## Catalog Ingestion Demo
+## 1. Catalog Ingestion Demo
 
 [catalog ingestion demo](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/wiki/Catalog-ingestion)
 
