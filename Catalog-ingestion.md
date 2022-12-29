@@ -52,4 +52,4 @@ Moreover, for this open dataset example, we also provide a query that creates a 
 
 ## 5. Ingestion of the catalog in Retail Search
 
-Once the table is created in BigQuery, it can be ingested into the Retail API following these [steps](https://cloud.google.com/retail/docs/upload-catalog#bq). If the catalog branch you're ingesting the catalog into already contains data, remember to [purge](https://cloud.google.com/retail/docs/upload-catalog#purge) it first.
+Once the table is created in BigQuery, it can be [ingested]((https://cloud.google.com/retail/docs/upload-catalog#bq)) into the Retail API. If the catalog branch you're ingesting the catalog into already contains data, remember to [purge](https://cloud.google.com/retail/docs/upload-catalog#purge) it first.
