@@ -42,4 +42,6 @@ In a nutshell, we make sure that every product has an unique id and a title (min
 
 ## 4. Fitting the catalog in the Retail Search schema
 
+The next step is to transform the catalog in BigQuery so it fits the Retail Search schema.
+
 ## 5. Ingestion of the catalog in Retail Search
