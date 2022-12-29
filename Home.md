@@ -8,5 +8,7 @@ This repo is currently composed of two main parts:
 
 ## 1. Catalog Ingestion Demo
 
+This demo shows an end-to-end catalog ingestion for [Retail Search](https://cloud.google.com/blog/topics/developers-practitioners/recommendations-ai-data-ingestion).
+
 [catalog ingestion demo](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/wiki/Catalog-ingestion)
 
