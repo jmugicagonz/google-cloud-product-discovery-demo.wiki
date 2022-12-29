@@ -17,6 +17,8 @@ The first step is getting a raw catalog in one of the common formats (e.g., CSV,
 
 ## 2. Preparing the catalog for ingestion in BigQuery
 
+In order to ingest your catalog in BigQuery, you first need to create a [dataset](https://cloud.google.com/bigquery/docs/datasets).
+
 ## 3. Assessing catalog quality
 
 ## 4. Fitting the catalog in the Retail Search schema
