@@ -22,7 +22,7 @@ In order to ingest your catalog in BigQuery, we first need to create a [dataset]
 
 The format of the catalog can be CSV, JSONL, AVRO, Parquet, etc. (Refer to the [documentation](https://cloud.google.com/bigquery/docs/loading-data#batch_loading) for a complete list)
 
-In this case, our format is JSON, so we will transform it to JSONL.
+In this case, our format is JSON, and we will transform it to JSONL.
 
 For the sake of commodity, and in order to make some preliminar transformations, we will use Python. These transformations will ease the process of fitting this catalog to the Retail Search schema. For this process, a managed Jupyter notebook will be [deployed](https://cloud.google.com/vertex-ai/docs/workbench/managed/create-instance) in [Vertex AI Workbench](https://cloud.google.com/vertex-ai/docs/workbench/introduction).
 
