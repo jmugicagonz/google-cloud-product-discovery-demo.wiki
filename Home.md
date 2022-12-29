@@ -4,11 +4,11 @@ This repo contains reusable assets for an easier prototyping of [Google Cloud Re
 
 The idea of this repo is to keep adding more assets to cover all the suite (Retail Search, Recommendations AI, Product Vision Search) for generic use cases.
 
-This repo is currently composed of two main parts:
+This repo is currently composed of two main parts. These two parts are connected, showcasing how a customer can begin with a raw catalog and have a functional website with Retail Search implemented.
 
 ## 1. Catalog Ingestion Demo
 
-This demo shows an end-to-end catalog ingestion for [Retail Search](https://cloud.google.com/blog/topics/developers-practitioners/recommendations-ai-data-ingestion).
+This demo shows an end-to-end catalog ingestion for [Retail Search](https://cloud.google.com/blog/topics/developers-practitioners/recommendations-ai-data-ingestion). Starting with a raw catalog from an [open dataset (BestBuy)](https://github.com/BestBuyAPIs/open-data-set), the catalog will be transformed to follow the [Retail Search schema](https://cloud.google.com/retail/docs/catalog#schema) and then ingested. Moreover, an example of how the quality of the catalog can be assessed will be given. Finally, the whole procedure will be evaluated, using Retail Search with the given catalog.
 
 [catalog ingestion demo](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/wiki/Catalog-ingestion)
 
