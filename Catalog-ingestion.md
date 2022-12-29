@@ -2,6 +2,11 @@
 
 This demo shows an end-to-end catalog ingestion for [Retail Search](https://cloud.google.com/blog/topics/developers-practitioners/recommendations-ai-data-ingestion). Starting with a raw catalog from an [open dataset (BestBuy)](https://github.com/BestBuyAPIs/open-data-set), the catalog will be transformed to follow the [Retail Search schema](https://cloud.google.com/retail/docs/catalog#schema) and then it will be ingested. Moreover, an example of how the quality of the catalog can be assessed will be given. Finally, the whole procedure will be evaluated, using Retail Search with the given catalog.
 
+The following Google Cloud products are used in this demo:
+- [Vertex AI Workbench](https://cloud.google.com/vertex-ai/docs/workbench/introduction)
+- [BigQuery](https://cloud.google.com/bigquery?utm_source=google&utm_medium=cpc&utm_campaign=emea-es-all-en-dr-bkws-all-all-trial-e-gcp-1011340&utm_content=text-ad-none-any-dev_c-cre_574561258287-adgp_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20Data%20Analytics%20~%20BigQuery%23v1-kwid_43700072692462273-kwd-47616965283-userloc_1005530&utm_term=kw_bigquery-net_g-plac_&gclid=CjwKCAiAkrWdBhBkEiwAZ9cdcO3wqTeHA2RJRRK60ar8J6j_5bmIWuKyuio1HzoeBJaYhdNbvFa_mRoCwH4QAvD_BwE&gclsrc=aw.ds)
+- [Retail Search](https://cloud.google.com/solutions/retail-product-discovery)
+
 ## 1. Getting the catalog
 
 The first step is getting a raw catalog in one of the common formats (e.g., CSV, JSON). In this case, we will download the [products.json.gz](https://github.com/BestBuyAPIs/open-data-set/blob/master/products.json.gz) file, which comes in JSON format.
