@@ -40,8 +40,16 @@ An example of SQL queries for this quality assessment and some basic SQL transfo
 
 In a nutshell, we make sure that every product has an unique id and a title (minimal fields [required](https://cloud.google.com/retail/docs/catalog#required-fields) for each product).
 
-## 4. Fitting the catalog in the Retail Search schema
+## 4. Fitting the catalog in the Retail API schema
 
-The next step is to transform the catalog in BigQuery so it fits the Retail Search schema.
+The next step is to transform the catalog in BigQuery so it fits the [Retail API schema](https://cloud.google.com/retail/docs/catalog#expandable-1).
+
+To achieve this step, the new table must be created [specifying a schema](https://cloud.google.com/bigquery/docs/schemas).
+
+We have built [template example](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/catalog-ingestion/templateSchemaMapping.sql) of a schema definition and mapping of fields from a source. It can be used for inspiration.
+
+Moreover, for this open dataset example, we also provide a query that creates a table with the right schema and maps each of the fields.
 
 ## 5. Ingestion of the catalog in Retail Search
+
+Once the table is created in BigQuery, it can be ingested into the Retail API following these [steps](https://cloud.google.com/retail/docs/upload-catalog#bq).
