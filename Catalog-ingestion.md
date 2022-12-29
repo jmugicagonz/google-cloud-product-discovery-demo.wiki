@@ -24,6 +24,8 @@ The format of the catalog can be CSV, JSONL, AVRO, Parquet, etc. (Refer to the [
 
 In this case, our format is JSON, so it needs to be transformed to JSONL.
 
+For the sake of commodity, and in order to make some preliminar transformations, we will use Python. These transformations will ease the process of fitting this catalog to the Retail Search schema. For this process, a managed Jupyter notebook will be [deployed](https://cloud.google.com/vertex-ai/docs/workbench/managed/create-instance) in [Vertex AI Workbench](https://cloud.google.com/vertex-ai/docs/workbench/introduction).
+
 ## 3. Assessing catalog quality
 
 ## 4. Fitting the catalog in the Retail Search schema
