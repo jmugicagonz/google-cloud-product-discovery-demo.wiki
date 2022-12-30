@@ -1,4 +1,4 @@
-# From a raw catalog to Retail Searchv
+# From a raw catalog to Retail Search
 
 <img width="1519" alt="image" src="https://user-images.githubusercontent.com/47819159/209935867-1396553d-2038-44b8-883a-2df6b67e6088.png">
 
