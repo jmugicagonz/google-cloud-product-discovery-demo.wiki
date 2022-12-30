@@ -51,6 +51,7 @@ npm start
 ```
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+#### Authentication when using a local server
 
 ### 2b. How to deploy the demo website in Cloud Run
 
