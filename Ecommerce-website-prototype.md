@@ -1,5 +1,7 @@
 # Prototype of an ecommerce website
 
+![ecommerceWebsite](https://user-images.githubusercontent.com/47819159/209982246-249d8987-c195-4f1d-a3d2-10058e91e66b.jpg)
+
 This demo shows how the [Retail API](https://cloud.google.com/retail/docs/reference/rest) can be implemented in an ecommerce website, connecting customers' custom front-end to Retail API as a back-end.
 
 The following Google Cloud products are used in this demo:
