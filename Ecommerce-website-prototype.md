@@ -61,3 +61,16 @@ When deploying the website on a local server, the authentication with the Google
 
 ### 2b. How to deploy the demo website in Cloud Run
 
+In order to deploy to Cloud Run, an example of a Cloud Build file, [cloudbuild.yaml](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/ecommerce-website/cloudbuild.yaml), is provided. This file containerises the App using [Docker](https://www.docker.com/), then pushes it to [Artifact Registry](https://cloud.google.com/artifact-registry), where a repo has been created. Finally, the image is deployed to Cloud Run.
+
+There variable `'europe-west1-docker.pkg.dev/pod-fr-retail/ecommerceproductdiscovery/ecommerceproddisc'` must be substituted with your value so it can work. In a future version, we'll change the `cloudbuild.yaml` to make it with variables that can be substituted, following this [guide](https://cloud.google.com/build/docs/configuring-builds/substitute-variable-values).
+
+For more information:
+
+* There is an [example](https://github.com/GoogleCloudPlatform/cloud-builders/tree/master/npm/examples/hello_world) provided by Google Cloud for inspiration to build the `cloudbuild.yaml` and the `Dockerfile` files.
+* There is a [Dockerfile](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/ecommerce-website/Dockerfile) used by Cloud Build to build the image. This file has been built inspired bu the [oficial example](https://github.com/vercel/next.js/tree/canary/examples/with-docker) provided by the Vercel team, as well as this [blog post](https://blog.logrocket.com/how-to-deploy-next-js-on-google-cloud-run/).
+* There is also an [guide](https://cloud.google.com/build/docs/deploying-builds/deploy-cloud-run#building_and_deploying_a_container) on how to code the `cloudbuild.yaml` build and deploy a container in Cloud Run. As that guide deploys the container to Container Registry (already deprecated), you can also use the format given in this other [guide](https://cloud.google.com/artifact-registry/docs/configure-cloud-build#docker) for the variable to make sure it is deployed to Artifact Registry.
+* The [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) can help you understand better the Dockerfile.
+
+
+#### Authentication when deploying in Cloud RUn
