@@ -17,9 +17,17 @@ In order to develop the demo website, the following technologies have been used:
 * [Nextjs](https://nextjs.org/)
 * [MUI](https://mui.com/)
 
-## How to build on top of the demo website
+## How to use the prototype
 
-## How to deploy the demo website locally
+### Install the gcloud CLI
+
+You need to install the gcloud CLI with this [guide](https://cloud.google.com/sdk/docs/install) to: 
+* Access the [Google Cloud APIs](https://cloud.google.com/apis/docs/overview).
+* Use the `gcloud` command to build and deploy the container in Cloud Run.
+
+### How to deploy the demo website locally
+
+### How to deploy the demo website locally
 
 First, run the development server:
 
@@ -40,5 +48,5 @@ npm start
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 
-## How to deploy the demo website in Cloud Run
+### How to deploy the demo website in Cloud Run
 
