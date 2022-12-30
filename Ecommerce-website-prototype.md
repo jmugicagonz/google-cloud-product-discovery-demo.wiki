@@ -33,7 +33,7 @@ You need to install the gcloud CLI with this [guide](https://cloud.google.com/sd
 
 ### How to deploy the demo website locally
 
-### How to deploy the demo website locally
+### How to deploy the demo website in Google Cloud
 
 First, run the development server:
 
