@@ -23,7 +23,7 @@ This prototype contains the structure to demo the use of Retail Search (already 
 
 You can either clone the repository and customise the code or contribute to this repo by adding new functionalities (e.g., Recommendations AI, Product Vision Search).
 
-In order to use and deploy the prototype, **follow these steps**:
+**In order to use and deploy the prototype, follow these steps**:
 
 ### 1. Install the gcloud CLI
 
