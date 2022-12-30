@@ -23,6 +23,10 @@ This prototype contains the structure to demo the use of Retail Search (already 
 
 You can either clone the repository and customise the code or contribute to this repo by adding new functionalities (e.g., Recommendations AI, Product Vision Search).
 
+In order to use it, you need to have a catalog already uploaded to the Retail API inside your project. If you do not have a catalog to the Retail API, refer to the [Catalog Ingestion Demo](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/wiki/Catalog-ingestion).
+
+Once you have a catalog uploaded, you can deploy this demo, query for products in the search bar and check the results! More functions are to come, this is just the beginning but we wanted to provide a solid structure to build on top of it!
+
 **In order to use and deploy the prototype, follow these steps**:
 
 ### 1. Install the gcloud CLI
