@@ -23,7 +23,7 @@ In order to develop the demo website, the following technologies have been used:
 
 You need to install the gcloud CLI with this [guide](https://cloud.google.com/sdk/docs/install) to: 
 * Access the [Google Cloud APIs](https://cloud.google.com/apis/docs/overview).
-* Use the `gcloud` command to build and deploy the container in Cloud Run.
+* Use the `gcloud` commands to build and deploy the container in Cloud Run. Moreover, it will be necessary to get an authentication token if the first two authentication methods that we'll see don't work.
 
 ### How to deploy the demo website locally
 
