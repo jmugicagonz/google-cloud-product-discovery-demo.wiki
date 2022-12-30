@@ -31,7 +31,7 @@ You need to install the gcloud CLI with this [guide](https://cloud.google.com/sd
 * Access the [Google Cloud APIs](https://cloud.google.com/apis/docs/overview).
 * Use the `gcloud` commands to build and deploy the container in Cloud Run. Moreover, it will be necessary to get an authentication token if the first two authentication methods that we'll see don't work.
 
-### 2a. How to deploy the demo website in Cloud Run
+### 2a. How to deploy the demo website in a local server
 
 First, run the development server:
 
