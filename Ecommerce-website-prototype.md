@@ -90,3 +90,13 @@ a. **Allow unauthenticated invocations**: you can attempt to open the Cloud Run 
 b. **How to create public Cloud Run services when Domain Restricted Sharing is enforced**: if the first method does not work, you can refer to this [post](https://cloud.google.com/blog/topics/developers-practitioners/how-create-public-cloud-run-services-when-domain-restricted-sharing-enforced) and try the proposed strategy to bypass the restriction. However, you need to have some [IAM permissions](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing) that you might not have.
 
 c. **Use the ModHeader extension**: if any of the first two methods work, there is still a third one that should work.
+To consume the service, we need to be authenticated. This can be achieved by injecting an Authorization field in the request headers.
+We could use curl to test this, but then any additional presentation or logic from our application would be lost. Instead, we'll install a Chrome extension called [ModHeader](https://chrome.google.com/webstore/detail/modheader/idgpnmonknjnojddfkpgkljpfnnfcklj?hl=en) that will allow us to do this from the browser and in a friendly way.
+So, go and install the extension. Once done, go back to your terminal and get identity token for your google account into your clipboard with gcloud:
+`gcloud auth print-identity-token | pbcopy`
+Then go back to ModHeader and add a new Request Header with the following values:
+*Key: `Authorization`
+*Value: `Bearer <paste your clipboard here>`
+The resulting header request should look like the following image:
+
+
