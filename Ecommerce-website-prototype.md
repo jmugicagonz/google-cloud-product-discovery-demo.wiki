@@ -106,4 +106,8 @@ Then go back to ModHeader and add a new Request Header with the following values
 
 The resulting header request should look like the following image:
 
+**ERROR UPLOADING IMAGE**
+
+We can now store this ModHeader configuration and give it a name, so every time it is active the header will be injected in our requests.
+
 
