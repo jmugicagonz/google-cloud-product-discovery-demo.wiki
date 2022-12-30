@@ -50,6 +50,8 @@ We have built [template example](https://github.com/jmugicagonz/google-cloud-pro
 
 Moreover, for this open dataset example, we also provide a query that creates a table with the right schema and maps each of the fields.
 
+A detailed explanation of each of the catalog fields can be found in the [documentation](https://cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.branches.products). An example of the product with the minimum required fields and a complete object can also be found in the [documentation](https://cloud.google.com/retail/docs/upload-catalog#json-format).
+
 ## 5. Ingestion of the catalog in Retail Search
 
 Once the table is created in BigQuery, it can be [ingested]((https://cloud.google.com/retail/docs/upload-catalog#bq)) into the Retail API. If the catalog branch you're ingesting the catalog into already contains data, remember to [purge](https://cloud.google.com/retail/docs/upload-catalog#purge) it first.
