@@ -65,6 +65,12 @@ In order to deploy to Cloud Run, an example of a Cloud Build file, [cloudbuild.y
 
 There variable `'europe-west1-docker.pkg.dev/pod-fr-retail/ecommerceproductdiscovery/ecommerceproddisc'` must be substituted with your value so it can work. In a future version, we'll change the `cloudbuild.yaml` to make it with variables that can be substituted, following this [guide](https://cloud.google.com/build/docs/configuring-builds/substitute-variable-values).
 
+Once the `cloudbuild.yaml` file has been defined, the following command can be used:
+```bash
+gcloud builds submit
+```
+
+
 For more information:
 
 * There is an [example](https://github.com/GoogleCloudPlatform/cloud-builders/tree/master/npm/examples/hello_world) provided by Google Cloud for inspiration to build the `cloudbuild.yaml` and the `Dockerfile` files.
@@ -73,4 +79,4 @@ For more information:
 * The [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) can help you understand better the Dockerfile.
 
 
-#### Authentication when deploying in Cloud RUn
+#### Authentication when deploying in Cloud Run
