@@ -14,3 +14,10 @@ In order to develop the demo website, the following technologies have been used:
 * [Reactjs](https://reactjs.org/)
 * [Nextjs](https://nextjs.org/)
 * [MUI](https://mui.com/)
+
+## How to build on top of the demo website
+
+## How to deploy the demo website locally
+
+## How to deploy the demo website in Cloud Run
+
