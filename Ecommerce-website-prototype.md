@@ -53,5 +53,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 #### Authentication when using a local server
 
+When deploying the website on a local server, the authentication with the Google Client Libraries is automatically handled by the [Google Cloud CLI](https://cloud.google.com/sdk/gcloud)
+
 ### 2b. How to deploy the demo website in Cloud Run
 
