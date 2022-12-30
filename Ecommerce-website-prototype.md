@@ -86,5 +86,7 @@ Once the container has been deployed in Cloud Run, the authentication with the G
 On the other side, it is probable that you get a `403 - Forbidden` error when you try to access the generated URL. We have identified three different ways to solve this.
 
 a. **Allow unauthenticated invocations**: you can attempt to open the Cloud Run service, go to `Security`, and select `Allow unauthenticated invocations`. However, this might not ve valid as it will give `AllUsers` the `Cloud Run Invoker` IAM role. This is blocked by domain restriction policies in many organizations.
+
 b. **How to create public Cloud Run services when Domain Restricted Sharing is enforced**: if the first method does not work, you can refer to this [post](https://cloud.google.com/blog/topics/developers-practitioners/how-create-public-cloud-run-services-when-domain-restricted-sharing-enforced) and try the proposed strategy to bypass the restriction. However, you need to have some [IAM permissions](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing) that you might not have.
+
 c. **Use the ModHeader extension**: if any of the first two methods work, there is still a third one that should work.
