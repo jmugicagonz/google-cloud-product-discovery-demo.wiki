@@ -21,6 +21,8 @@ In order to develop the demo website, the following technologies have been used:
 
 This prototype contains the structure to demo the use of Retail Search (already included) and other Product Discovery products (Recommendations AI and Product Vision Search) or any other functionality you can imagine. Customising the front-end with Nextjs and MUI or other components and connecting it to Google Cloud or other backends, you have a structure ready to be containerised and deployed in Cloud Run to show and share you prototype.
 
+You can either clone the repository and customise the code or contribute to this repo by adding new functionalities (e.g., Recommendations AI, Product Vision Search).
+
 ### Install the gcloud CLI
 
 You need to install the gcloud CLI with this [guide](https://cloud.google.com/sdk/docs/install) to: 
