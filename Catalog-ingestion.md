@@ -1,4 +1,6 @@
-# From a raw catalog to Retail Search
+# From a raw catalog to Retail Searchv
+
+<img width="1519" alt="image" src="https://user-images.githubusercontent.com/47819159/209935867-1396553d-2038-44b8-883a-2df6b67e6088.png">
 
 This demo shows an end-to-end catalog ingestion for [Retail Search](https://cloud.google.com/blog/topics/developers-practitioners/recommendations-ai-data-ingestion). Starting with a raw catalog from an [open dataset (BestBuy)](https://github.com/BestBuyAPIs/open-data-set), the catalog will be transformed to follow the [Retail Search schema](https://cloud.google.com/retail/docs/catalog#schema) and then it will be ingested. Moreover, an example of how the quality of the catalog can be assessed will be given. Finally, the whole procedure will be evaluated, using Retail Search with the given catalog.
 
