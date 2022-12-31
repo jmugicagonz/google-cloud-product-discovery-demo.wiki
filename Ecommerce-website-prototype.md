@@ -101,8 +101,8 @@ So, go and install the extension. Once done, go back to your terminal and get id
 
 Then go back to ModHeader and add a new Request Header with the following values:
 
-*Key: `Authorization`
-*Value: `Bearer <paste your clipboard here>`
+* Key: `Authorization`
+* Value: `Bearer <paste your clipboard here>`
 
 The resulting header request should look like the following image:
 
