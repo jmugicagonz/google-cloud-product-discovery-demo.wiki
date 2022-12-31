@@ -63,9 +63,7 @@ When deploying the website on a local server, the authentication with the Google
 
 In order to deploy to Cloud Run, an example of a Cloud Build file, [cloudbuild.yaml](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/ecommerce-website/cloudbuild.yaml), is provided. This file containerises the App using [Docker](https://www.docker.com/), then pushes it to [Artifact Registry](https://cloud.google.com/artifact-registry), where a repo has been created. Finally, the image is deployed to Cloud Run.
 
-There variable `'europe-west1-docker.pkg.dev/pod-fr-retail/ecommerceproductdiscovery/ecommerceproddisc'` must be substituted with your value so it can work. In a future version, we'll change the `cloudbuild.yaml` to make it with variables that can be substituted, following this [guide](https://cloud.google.com/build/docs/configuring-builds/substitute-variable-values).
-
-Once the `cloudbuild.yaml` file has been defined, the following command can be used:
+Once the repository in Artifact Registry file has been created, the following command can be used to launch the `cloudbuild.yaml`:
 ```bash
 gcloud builds submit --config=cloudbuild.yaml --region=_YOUR_DEFINED_REGION_ --project=_YOUR_PROJECT_ID_ --substitutions=_NAME_REPO_ART_REG=_YOUR_REPO_ARTUFACT_REGISTRY_
 ```
