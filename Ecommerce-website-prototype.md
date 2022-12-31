@@ -106,7 +106,7 @@ Then go back to ModHeader and add a new Request Header with the following values
 
 The resulting header request should look like the following image:
 
-**ERROR UPLOADING IMAGE**
+![Modheader](https://user-images.githubusercontent.com/47819159/210132438-5f4f4653-35d6-4d14-97b9-c74132cfa63d.jpg)
 
 We can now store this ModHeader configuration and give it a name, so every time it is active the header will be injected in our requests.
 
