@@ -50,7 +50,7 @@ To achieve this step, the new table must be created [specifying a schema](https:
 
 We have built [template example](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/catalog-ingestion/templateSchemaMapping.sql) of a schema definition and mapping of fields from a source. It can be used for inspiration.
 
-Moreover, for this open dataset example, we also provide an example of [query](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/catalog-ingestion/schemaMappingExample.sql) that creates a table with the right schema and maps each of the fields.
+Moreover, for this open dataset example, we also provide an example of [query](https://github.com/jmugicagonz/google-cloud-product-discovery-demo/blob/main/catalog-ingestion/schemaMappingExample.sql) that creates a table with the right schema and maps each of the fields from the source table to those in the destination table.
 
 A detailed explanation of each of the catalog fields can be found in the [documentation](https://cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.branches.products). An example of the product with the minimum required fields and a complete object can also be found in the [documentation](https://cloud.google.com/retail/docs/upload-catalog#json-format).
 
