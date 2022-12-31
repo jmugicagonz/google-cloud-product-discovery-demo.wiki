@@ -67,7 +67,12 @@ There variable `'europe-west1-docker.pkg.dev/pod-fr-retail/ecommerceproductdisco
 
 Once the `cloudbuild.yaml` file has been defined, the following command can be used:
 ```bash
-gcloud builds submit
+gcloud builds submit --config=cloudbuild.yaml --region=_YOUR_DEFINED_REGION_ --project=_YOUR_PROJECT_ID_ --substitutions=_NAME_REPO_ART_REG=_YOUR_REPO_ARTUFACT_REGISTRY_
+```
+
+An example of this command is:
+```bash
+gcloud builds submit --config=cloudbuild.yaml --region="europe-west1" --project="pod-fr-retail" --substitutions=_NAME_REPO_ART_REG="ecommerceproductdiscovery"
 ```
 
 
