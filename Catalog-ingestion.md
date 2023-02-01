@@ -56,4 +56,4 @@ A detailed explanation of each of the catalog fields can be found in the [docume
 
 ## 5. Ingestion of the catalog in Retail Search
 
-Once the table is created in BigQuery, it can be [ingested]((https://cloud.google.com/retail/docs/upload-catalog#bq)) into the Retail API. If the catalog branch you're ingesting the catalog into already contains data, remember to [purge](https://cloud.google.com/retail/docs/upload-catalog#purge) it first.
+Once the table is created in BigQuery, it can be [ingested]((https://cloud.google.com/retail/docs/upload-catalog#bq)) into the Retail API. If the catalog branch you're ingesting the catalog into already contains data, remember to [purge](https://cloud.google.com/retail/docs/upload-catalog#purge) it first. To ingest it, you can do it directly in the Retail AI console (in the Data part).
